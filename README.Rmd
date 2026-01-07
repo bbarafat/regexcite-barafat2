@@ -18,7 +18,7 @@ knitr::opts_chunk$set(
 [rematch2](https://cran.r-project.org/package=rematch2).**
 
 # regexcite
-
+ 
 <!-- badges: start -->
 <!-- badges: end -->
 
